@@ -390,6 +390,10 @@ rule-providers:
     <<: *Classical
     path: ./rules/direct_域.list
     url: "https://raw.githubusercontent.com/Wo254992/rule-set/refs/heads/main/Direct.list"
+  MuseAI_域:
+    <<: *Domain
+    path: ./rules/MuseAI.mrs
+    url: "https://raw.githubusercontent.com/Wo254992/rule-set/refs/heads/main/MuseAI.mrs"
   Emby_域:
     <<: *Classical
     path: ./rules/Emby_域.list
@@ -556,6 +560,7 @@ rules:
   - DST-PORT,853,DNS连接
   - RULE-SET,direct_域,🌐 本机·本地直连
   - RULE-SET,远程自定义,自定义
+  - RULE-SET,MuseAI_域,OpenAI
   - RULE-SET,Emby_域,Emby
   - RULE-SET,自定义规则,特殊地址
   - RULE-SET,WebRTC_端/域,WebRTC
