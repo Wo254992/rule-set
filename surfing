@@ -514,6 +514,10 @@ rule-providers:
     <<: *Domain
     path: ./rules/OpenAI.mrs
     url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/openai.mrs"
+  MetaAI_域:
+    <<: *Domain
+    path: ./rules/MetaAI.mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/meta-ai.mrs"
   Netflix_域:
     <<: *Domain
     path: ./rules/Netflix.mrs
