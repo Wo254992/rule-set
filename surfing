@@ -588,6 +588,7 @@ rules:
   - RULE-SET,Facebook_域,Facebook
   - RULE-SET,Facebook_IP,Facebook,no-resolve
   - RULE-SET,OpenAI_域,OpenAI
+  - RULE-SET,MetaAI_域,OpenAI
   - RULE-SET,OpenAI_IP,OpenAI,no-resolve
   - RULE-SET,Apple_域,Apple
   - RULE-SET,Apple_IP,Apple,no-resolve
